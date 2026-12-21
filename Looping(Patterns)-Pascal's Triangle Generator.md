@@ -33,10 +33,7 @@ from math import factorial
 rows = int(input("Enter the number of rows: "))
 
 for n in range(rows):
-    # Print spaces to shape the triangle
     print(" " * (rows - n - 1), end="")
-
-    # Compute and print C(n, k) for each position in the row
     for k in range(n + 1):
         value = factorial(n) // (factorial(k) * factorial(n - k))
         print(value, end=" ")
